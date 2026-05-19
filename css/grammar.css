@@ -1,0 +1,472 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --brand: teal;
+    --brand-dark: teal;
+    --brand-soft: lightblue;
+    --hero-bg: rgb(237, 233, 233);
+    --footer-bg: rgba(236, 183, 92, 0.771);
+    --accent: #258def;
+    --ink: #000000;
+    --muted: rgb(72, 69, 69);
+    --line: #d9e2e7;
+    --surface: #ffffff;
+    --surface-soft: #f6f8f9;
+    --shadow: 0 14px 36px rgba(23, 32, 38, 0.1);
+    --radius: 8px;
+    --container: 1180px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-width: 320px;
+    overflow-x: hidden;
+    color: var(--ink);
+    background: var(--surface);
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    line-height: 1.55;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: inherit;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 24px;
+    width: 100%;
+    padding: 12px max(20px, calc((100vw - var(--container)) / 2 + 20px));
+    background: var(--brand);
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+    flex-wrap: wrap;
+}
+
+.picture {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.picture img {
+    width: 88px;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: contain;
+    border-radius: 40px;
+    margin: 12px;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 20px 30px;
+    margin-left: auto;
+}
+
+nav a {
+    position: relative;
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.2;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -7px;
+    width: 0;
+    height: 3px;
+    background: #ffffff;
+    transition: width 0.2s ease;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 100px;
+    width: 100%;
+    background: rgb(237, 233, 233) ;
+}
+
+header h1 {
+    font-size: 34px;
+}
+
+
+.container{
+    /* background: greenyellow; */
+    width: 50%;
+    margin-top: 24px;
+    display: flex;
+    justify-self: center;
+}
+.content h2{
+    text-align: center;
+    padding: 56px;
+}
+.usage{
+    background:lightgrey;
+    padding: 12px ;
+    margin-bottom: 12px;
+}
+.positive, .negative, .question{
+    padding-bottom: 12px;
+}
+.guide{
+    margin-top: 32px;
+}
+.do,.does{
+    display: flex;
+}
+
+.s{
+    margin-top: 56px;
+}
+.rules{
+    margin-top: 56px;
+}
+.rules li{
+    padding: 6px;
+}
+.adverb-frequency{
+    padding-top: 24px;
+}
+.adverb-frequency span{
+    color: teal;
+}
+.ex-adverb b{
+    color: teal;
+}
+.practices form .one{
+    display: flex;
+    padding: 8px;
+    /* background: red; */
+   
+}
+.practices{
+    margin-top: 24px;
+}
+.practices h3{
+    font-size: 20px;
+    padding-top: 56px;
+    padding-bottom: 24px;
+}
+.guide{
+    margin-left: 100px;
+}
+hr{
+    width: 64%;
+}
+select option{
+    width: 4%;
+}
+#mypractices{
+    width: 132px;
+    height: 28px;
+}
+form select{
+    font-size: 17px;
+}
+.does p{
+    padding: 8px;
+    width: 30%;
+    width: 100%;
+}
+.button-check-answer{
+    margin-top: 24px;
+    margin-bottom: 100px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 12px;
+    background: teal;
+    color: white;
+    display: flex;
+    justify-self: center;
+}
+
+
+
+
+
+footer{
+    padding: 56px;
+    background: wheat;
+
+}
+.menu-footer{
+    display: flex;
+    justify-content: space-evenly;
+}
+.logo img{
+    width: 56px;
+    padding-top: 36px;
+}
+.link-own-website,.link-website{
+    display: flex;
+    flex-direction: column; 
+}
+.link-own-website a{
+    text-decoration: none;
+}
+.link-own-website i{
+    font-size: 30px;
+    margin-right: 12px;
+  
+}
+.link-website a, .link-own-website a{
+    padding: 8px;
+}
+.footer-describe p{
+    font-size: 14px;
+    color: rgb(72, 69, 69);
+}
+.footer-describe{
+    padding: 56px 248px;
+}
+
+
+
+@media (max-width: 320px) {
+    .navbar {
+        width: 400%;
+        padding: 24px 32px;
+
+    }
+    .menu {
+        gap: 10px;
+    }
+    .navbar .menu a{
+        font-size: 38px;
+
+    }
+    .picture img{
+        width: 156px;
+        border-radius: 100px;
+    }
+
+    header{
+        width: 400%;
+        padding: 14px 24px;
+    }
+    header h1{
+        font-size: 48px;
+    }
+    header .paragraph{
+        font-size: 32px;
+    }
+    .content{
+        font-size: 32px;
+    }
+    .container{
+        margin-left: 900px;
+        align-self: center;
+        align-content: center;
+        width: 300%;
+    }
+    .guide{
+        margin-left: 0px;
+        padding: 50px;
+    }
+    .menu-footer .logo img{
+        width: 200px;
+        border-radius: 100px;
+    }
+    footer{
+        width: 400%;
+        padding: 14px 24px;;
+    }
+    .menu-footer a{
+        font-size: 32px;
+    }
+    .footer-describe p{
+        font-size: 32px;
+    }
+    
+}
+
+/* Bootstrap responsive support while keeping the original visual style */
+@media (max-width: 1024px) {
+    .navbar {
+        position: static;
+        padding: 14px 24px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-left: 0;
+    }
+
+    nav a {
+        font-size: 18px;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 12px;
+        padding: 24px;
+        text-align: center;
+    }
+
+    .container {
+        width: min(100% - 32px, 900px);
+        margin: 24px auto 0;
+        display: block;
+    }
+
+    .guide {
+        width: min(100% - 32px, 900px);
+        margin: 32px auto 0;
+    }
+
+    hr {
+        width: 100%;
+    }
+
+    .does,
+    .do {
+        flex-wrap: wrap;
+    }
+
+    .does p {
+        width: 100%;
+    }
+
+    .menu-footer {
+        flex-wrap: wrap;
+        gap: 32px;
+    }
+
+    .footer-describe {
+        padding: 40px 80px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar,
+    header,
+    footer {
+        width: 100%;
+    }
+
+    .picture img {
+        width: 64px;
+        margin: 4px;
+    }
+
+    .menu {
+        width: 100%;
+        gap: 12px 18px;
+    }
+
+    nav a {
+        font-size: 16px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    header .paragraph {
+        font-size: 18px;
+    }
+
+    .content,
+    .guide {
+        font-size: 16px;
+    }
+
+    .guide {
+        padding: 0;
+    }
+
+    .practices form .one {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    form select,
+    #mypractices {
+        width: auto;
+        max-width: 100%;
+    }
+
+    .menu-footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .menu-footer .logo img {
+        width: 76px;
+    }
+
+    .menu-footer a,
+    .footer-describe p {
+        font-size: 16px;
+    }
+
+    .footer-describe {
+        padding: 32px 0 0;
+        text-align: center;
+    }
+}
+
+@media (max-width: 425px) {
+    .navbar {
+        padding: 14px 12px;
+    }
+
+    .menu {
+        gap: 10px 12px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    .container,
+    .guide {
+        width: calc(100% - 24px);
+    }
+}
